@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtro de Domínios .com.br - Teste</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilo extra para destacar a área de output durante o teste */
+        #output { border: 2px dashed blue; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Filtrar Domínios .com.br (Teste com Alerta)</h1>
+
+        <label for="fileInput">Selecione um arquivo (.txt ou .csv):</label>
+        <input type="file" id="fileInput" accept=".txt,.csv">
+
+        <div class="slider-container">
+            <label for="exactLengthSlider">Número exato de caracteres no prefixo:</label>
+            <div class="slider-wrapper">
+                 <input type="range" id="exactLengthSlider" name="exactLength" min="1" max="10" value="4">
+                 <span id="exactLengthValue" aria-live="polite">4</span>
+            </div>
+        </div>
+        <button id="processButton">Processar Arquivo</button>
+
+        <div id="results">
+            <h2>Domínios Filtrados:</h2>
+            <pre id="output">Ajuste o slider e selecione um arquivo.</pre>
+        </div>
+    </div>
+
+    <script src="test.js"></script>
+</body>
+</html>
