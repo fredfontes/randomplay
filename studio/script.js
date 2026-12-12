@@ -1,3 +1,83 @@
+// Detecção automática de idioma (PT / EN)
+const translations = {
+  pt: {
+    navGames: "Jogos",
+    navContact: "Contato",
+    heroBadge: "RANDOMPLAY STUDIO // INDIE GAMES",
+    heroTitle: "JOGOS COM ALMA ARCADE",
+    heroDesc: "O RandomPlay Studio cria experiências diretas, responsivas e cheias de personalidade para jogar no navegador.",
+    heroCtaPrimary: "Explorar Catálogo",
+    heroCtaSecondary: "Ir para RandomPlay.me",
+    statusTag: "STATUS DO ESTÚDIO",
+    statusTitle: "Pronto para Jogar",
+    statusDesc: "Títulos leves, rápidos e acessíveis diretamente pelo navegador.",
+    statGames: "Jogos no Catálogo",
+    statWeb: "Web & Indie",
+    catalogTitle: "CATÁLOGO DE JOGOS",
+    catalogSubtitle: "Nossos títulos publicados e em evolução contínua.",
+    tufgTag: "ARCADE / AÇÃO",
+    tufgDesc: "Acelere no limite, vença corridas e gerencie caixa para comprar carros mais potentes em um desafio frenético.",
+    rodTag: "CORRIDA / DISTOPIA",
+    rodDesc: "Velocidade brutal em pistas distópicas onde cada batida define a sobrevivência.",
+    nbuTag: "ESPORTE / ARCADE",
+    nbuDesc: "Um jogo arcade, com movimentos especiais e times fictícios das universidades brasileiras.",
+    playNow: "Jogar Agora",
+    ecoTitle: "Não sabe o que jogar na Steam?",
+    ecoDesc: "Conheça o <strong>randomplay.me</strong>, nosso sorteador de jogos aleatórios para bibliotecas Steam. Informe seu SteamID e descubra seu próximo jogo em segundos.",
+    ecoCta: "Ver sugestão",
+    footerCopy: "© 2026 RandomPlay Studio. Todos os direitos reservados.",
+    footerPart: "Parte do ecossistema"
+  },
+  en: {
+    navGames: "Games",
+    navContact: "Contact",
+    heroBadge: "RANDOMPLAY STUDIO // INDIE GAMES",
+    heroTitle: "GAMES WITH ARCADE SOUL",
+    heroDesc: "RandomPlay Studio crafts direct, responsive, and personality-packed experiences to play right in your browser.",
+    heroCtaPrimary: "Explore Catalog",
+    heroCtaSecondary: "Go to RandomPlay.me",
+    statusTag: "STUDIO STATUS",
+    statusTitle: "Ready to Play",
+    statusDesc: "Lightweight, fast, and accessible titles directly in your browser.",
+    statGames: "Games in Catalog",
+    statWeb: "Web & Indie",
+    catalogTitle: "GAME CATALOG",
+    catalogSubtitle: "Our published titles in continuous evolution.",
+    tufgTag: "ARCADE / ACTION",
+    tufgDesc: "Push to the limit, win races, and manage your cash to buy more powerful cars in a frantic challenge.",
+    rodTag: "RACING / DYSTOPIA",
+    rodDesc: "Brutal speed on dystopian tracks where every crash defines survival.",
+    nbuTag: "SPORTS / ARCADE",
+    nbuDesc: "An arcade basketball game featuring special moves and fictional Brazilian university teams.",
+    playNow: "Play Now",
+    ecoTitle: "Not sure what to play on Steam?",
+    ecoDesc: "Check out <strong>randomplay.me</strong>, our random game picker for Steam libraries. Enter your SteamID and discover your next game in seconds.",
+    ecoCta: "Get suggestion",
+    footerCopy: "© 2026 RandomPlay Studio. All rights reserved.",
+    footerPart: "Part of the"
+  }
+};
+
+function applyLanguage() {
+  const userLang = (navigator.language || "en").toLowerCase();
+  const lang = userLang.startsWith("pt") ? "pt" : "en";
+  const dict = translations[lang];
+
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key]) {
+      if (key === "ecoDesc") {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key];
+      }
+    }
+  });
+}
+
+applyLanguage();
+
 // Menu mobile
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");

@@ -42,9 +42,9 @@
       </button>
 
       <nav id="navLinks" class="nav-links" aria-label="Navegação principal">
-        <a href="#jogos">Jogos</a>
+        <a href="#jogos" data-i18n="navGames">Jogos</a>
         <a href="#ecossistema">RandomPlay.me</a>
-        <a href="https://github.com/fredfontes" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:studio@randomplay.me?subject=Site" data-i18n="navContact">Contato</a>
       </nav>
     </div>
   </header>
@@ -53,32 +53,31 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="reveal">
-          <span class="badge">RANDOMPLAY STUDIO // INDIE GAMES</span>
-          <h1 class="font-display">JOGOS COM ALMA ARCADE</h1>
-          <p>
-            Nascido do mesmo universo visual do <strong>randomplay.me</strong>, o RandomPlay Studio cria
-            experiências diretas, responsivas e cheias de personalidade para jogar no navegador.
+          <span class="badge" data-i18n="heroBadge">RANDOMPLAY STUDIO // INDIE GAMES</span>
+          <h1 class="font-display" data-i18n="heroTitle">JOGOS COM ALMA ARCADE</h1>
+          <p data-i18n="heroDesc">
+            O RandomPlay Studio cria experiências diretas, responsivas e cheias de personalidade para jogar no navegador.
           </p>
           <div class="hero-actions">
-            <a href="#jogos" class="btn btn-primary">Explorar Catálogo</a>
-            <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ir para RandomPlay.me</a>
+            <a href="#jogos" class="btn btn-primary" data-i18n="heroCtaPrimary">Explorar Catálogo</a>
+            <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="heroCtaSecondary">Ir para RandomPlay.me</a>
           </div>
         </div>
 
         <aside class="hero-stat-card reveal" aria-label="Resumo do estúdio">
-          <span class="game-tag">STATUS DO ESTÚDIO</span>
-          <h2 class="font-display" style="margin-top: 8px; font-size: 22px;">Pronto para Jogar</h2>
-          <p style="color: var(--text-muted); font-size: 14px; margin-top: 8px;">
+          <span class="game-tag" data-i18n="statusTag">STATUS DO ESTÚDIO</span>
+          <h2 class="font-display" style="margin-top: 8px; font-size: 22px;" data-i18n="statusTitle">Pronto para Jogar</h2>
+          <p style="color: var(--text-muted); font-size: 14px; margin-top: 8px;" data-i18n="statusDesc">
             Títulos leves, rápidos e acessíveis diretamente pelo navegador.
           </p>
           <div class="stat-row">
             <div class="stat-box">
               <div class="stat-num font-display">03</div>
-              <div class="stat-label">Jogos no Catálogo</div>
+              <div class="stat-label" data-i18n="statGames">Jogos no Catálogo</div>
             </div>
             <div class="stat-box">
               <div class="stat-num font-display">100%</div>
-              <div class="stat-label">Web &amp; Indie</div>
+              <div class="stat-label" data-i18n="statWeb">Web &amp; Indie</div>
             </div>
           </div>
         </aside>
@@ -88,8 +87,8 @@
     <section id="jogos" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <h2 class="font-display">CATÁLOGO DE JOGOS</h2>
-          <p>Nossos títulos publicados e em evolução contínua.</p>
+          <h2 class="font-display" data-i18n="catalogTitle">CATÁLOGO DE JOGOS</h2>
+          <p data-i18n="catalogSubtitle">Nossos títulos publicados e em evolução contínua.</p>
         </div>
 
         <div class="games-grid">
@@ -110,16 +109,16 @@
                 </div>
               </div>
               <div class="game-meta">
-                <span class="game-tag">ARCADE / AÇÃO</span>
+                <span class="game-tag" data-i18n="tufgTag">ARCADE / AÇÃO</span>
                 <span class="game-domain">tufg.online</span>
               </div>
               <h3 class="font-display">The Urge For Gas</h3>
-              <p>
-                Sobreviva, gerencie combustível e acelere no limite em um desafio frenético.
+              <p data-i18n="tufgDesc">
+                Acelere no limite, vença corridas e gerencie caixa para comprar carros mais potentes em um desafio frenético.
               </p>
             </div>
             <div class="game-actions">
-              <a href="https://tufg.online" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <a href="https://tufg.online" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="playNow">
                 Jogar Agora
               </a>
             </div>
@@ -142,16 +141,16 @@
                 </div>
               </div>
               <div class="game-meta">
-                <span class="game-tag">CORRIDA / DISTOPIA</span>
+                <span class="game-tag" data-i18n="rodTag">CORRIDA / DISTOPIA</span>
                 <span class="game-domain">rod.randomplay.me</span>
               </div>
               <h3 class="font-display">Race of Dystopia</h3>
-              <p>
-                Velocidade brutal em pistas distópicas onde cada segundo define a sobrevivência.
+              <p data-i18n="rodDesc">
+                Velocidade brutal em pistas distópicas onde cada batida define a sobrevivência.
               </p>
             </div>
             <div class="game-actions">
-              <a href="https://rod.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <a href="https://rod.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="playNow">
                 Jogar Agora
               </a>
             </div>
@@ -174,16 +173,16 @@
                 </div>
               </div>
               <div class="game-meta">
-                <span class="game-tag">ESPORTE / ARCADE</span>
+                <span class="game-tag" data-i18n="nbuTag">ESPORTE / ARCADE</span>
                 <span class="game-domain">nbu.randomplay.me</span>
               </div>
               <h3 class="font-display">Novo Basquete Universitário</h3>
-              <p>
+              <p data-i18n="nbuDesc">
                 Um jogo arcade, com movimentos especiais e times fictícios das universidades brasileiras.
               </p>
             </div>
             <div class="game-actions">
-              <a href="https://nbu.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <a href="https://nbu.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="playNow">
                 Jogar Agora
               </a>
             </div>
@@ -196,13 +195,13 @@
       <div class="container">
         <div class="ecosystem-card reveal">
           <div>
-            <h3 class="font-display">Não sabe o que jogar na Steam?</h3>
-            <p>
+            <h3 class="font-display" data-i18n="ecoTitle">Não sabe o que jogar na Steam?</h3>
+            <p data-i18n="ecoDesc">
               Conheça o <strong>randomplay.me</strong>, nosso sorteador de jogos aleatórios para bibliotecas Steam.
               Informe seu SteamID e descubra seu próximo jogo em segundos.
             </p>
           </div>
-          <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver sugestão</a>
+          <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="ecoCta">Ver sugestão</a>
         </div>
       </div>
     </section>
@@ -210,9 +209,9 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 RandomPlay Studio. Todos os direitos reservados.</span>
+      <span data-i18n="footerCopy">© 2026 RandomPlay Studio. Todos os direitos reservados.</span>
       <span>
-        Parte do ecossistema <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer">randomplay.me</a>
+        <span data-i18n="footerPart">Parte do ecossistema</span> <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer">randomplay.me</a>
       </span>
     </div>
   </footer>
