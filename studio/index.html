@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RandomPlay Studio — Indie Game Studio</title>
+  <meta name="description" content="RandomPlay Studio: estúdio independente de jogos digitais. Conheça The Urge For Gas e Race of Dystopia." />
+  <link rel="icon" type="image/svg+xml" href="../assets/randomplay_logo_p.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand font-display">
+        <img src="../assets/randomplay_logo_p.svg" alt="RandomPlay Logo" class="brand-logo" width="28" height="28" />
+        RANDOMPLAY STUDIO
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navLinks">
+        Menu
+      </button>
+
+      <nav id="navLinks" class="nav-links" aria-label="Navegação principal">
+        <a href="#jogos">Jogos</a>
+        <a href="#ecossistema">RandomPlay.me</a>
+        <a href="https://github.com/fredfontes" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="badge">RANDOMPLAY STUDIO // INDIE GAMES</span>
+          <h1 class="font-display">JOGOS COM ALMA ARCADE</h1>
+          <p>
+            Nascido do mesmo universo visual do <strong>randomplay.me</strong>, o RandomPlay Studio cria
+            experiências diretas, responsivas e cheias de personalidade para jogar no navegador.
+          </p>
+          <div class="hero-actions">
+            <a href="#jogos" class="btn btn-primary">Explorar Catálogo</a>
+            <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ir para RandomPlay.me</a>
+          </div>
+        </div>
+
+        <aside class="hero-stat-card reveal" aria-label="Resumo do estúdio">
+          <span class="game-tag">STATUS DO ESTÚDIO</span>
+          <h2 class="font-display" style="margin-top: 8px; font-size: 22px;">Pronto para Jogar</h2>
+          <p style="color: var(--text-muted); font-size: 14px; margin-top: 8px;">
+            Títulos leves, rápidos e acessíveis diretamente pelo navegador.
+          </p>
+          <div class="stat-row">
+            <div class="stat-box">
+              <div class="stat-num font-display">03</div>
+              <div class="stat-label">Jogos no Catálogo</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num font-display">100%</div>
+              <div class="stat-label">Web &amp; Indie</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="jogos" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="font-display">CATÁLOGO DE JOGOS</h2>
+          <p>Nossos títulos publicados e em evolução contínua.</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card reveal" data-tilt>
+            <div>
+              <div class="game-meta">
+                <span class="game-tag">ARCADE / AÇÃO</span>
+                <span class="game-domain">tufg.online</span>
+              </div>
+              <h3 class="font-display">The Urge For Gas</h3>
+              <p>
+                Sobreviva, gerencie combustível e acelere no limite em um desafio frenético.
+              </p>
+            </div>
+            <div class="game-actions">
+              <a href="https://tufg.online" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Jogar Agora
+              </a>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-tilt>
+            <div>
+              <div class="game-meta">
+                <span class="game-tag">CORRIDA / DISTOPIA</span>
+                <span class="game-domain">rod.randomplay.me</span>
+              </div>
+              <h3 class="font-display">Race of Dystopia</h3>
+              <p>
+                Velocidade brutal em pistas distópicas onde cada segundo define a sobrevivência.
+              </p>
+            </div>
+            <div class="game-actions">
+              <a href="https://rod.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Jogar Agora
+              </a>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-tilt>
+            <div>
+              <div class="game-meta">
+                <span class="game-tag">ESPORTE / ARCADE</span>
+                <span class="game-domain">nbu.randomplay.me</span>
+              </div>
+              <h3 class="font-display">Novo Basquete Universitário</h3>
+              <p>
+                Um jogo arcade, com movimentos especiais e times fictícios das universidades brasileiras.
+              </p>
+            </div>
+            <div class="game-actions">
+              <a href="https://nbu.randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Jogar Agora
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecossistema" class="section">
+      <div class="container">
+        <div class="ecosystem-card reveal">
+          <div>
+            <h3 class="font-display">Não sabe o que jogar na Steam?</h3>
+            <p>
+              Conheça o <strong>randomplay.me</strong>, nosso sorteador de jogos aleatórios para bibliotecas Steam.
+              Informe seu SteamID e descubra seu próximo jogo em segundos.
+            </p>
+          </div>
+          <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver sugestão</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 RandomPlay Studio. Todos os direitos reservados.</span>
+      <span>
+        Parte do ecossistema <a href="https://randomplay.me" target="_blank" rel="noopener noreferrer">randomplay.me</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
