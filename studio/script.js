@@ -54,3 +54,36 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+// Carrossel de prints de gameplay
+document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+  const track = carousel.querySelector(".carousel-track");
+  const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+  const prevBtn = carousel.querySelector(".carousel-btn.prev");
+  const nextBtn = carousel.querySelector(".carousel-btn.next");
+  let index = 0;
+  const total = dots.length;
+
+  function updateCarousel(newIndex) {
+    index = (newIndex + total) % total;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => dot.classList.toggle("active", i === index));
+  }
+
+  prevBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    updateCarousel(index - 1);
+  });
+
+  nextBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    updateCarousel(index + 1);
+  });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", (e) => {
+      e.stopPropagation();
+      updateCarousel(i);
+    });
+  });
+});

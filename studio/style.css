@@ -20,6 +20,27 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-color: #EC8281 #2B2120;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2B2120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #EC8281;
+  border-radius: 999px;
+  border: 2px solid #2B2120;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D80303;
 }
 
 body {
@@ -297,7 +318,8 @@ body {
   opacity: 1;
 }
 
-.game-thumb {
+.game-carousel {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-sm);
@@ -307,16 +329,90 @@ body {
   background: var(--bg-dark);
 }
 
-.game-thumb img {
+.game-carousel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, transparent 45%, rgba(43, 33, 32, 0.55) 100%),
+    linear-gradient(135deg, rgba(216, 3, 3, 0.16), rgba(43, 33, 32, 0.28));
+  pointer-events: none;
+  z-index: 2;
+}
+
+.carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.35s ease;
+}
+
+.carousel-track img {
+  flex: 0 0 100%;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: contrast(1.12) saturate(1.15) sepia(0.16) hue-rotate(-10deg);
   transition: transform 0.35s ease;
 }
 
-.game-card:hover .game-thumb img {
-  transform: scale(1.04);
+.game-card:hover .carousel-track img {
+  transform: scale(1.03);
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  background: rgba(43, 33, 32, 0.78);
+  color: #FFFFFF;
+  border: 1px solid rgba(236, 130, 129, 0.5);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.carousel-btn:hover {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.carousel-btn.prev { left: 8px; }
+.carousel-btn.next { right: 8px; }
+
+.carousel-dots {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 6px;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-dot.active {
+  background: #EC8281;
+  transform: scale(1.25);
 }
 
 .game-meta {
