@@ -59,8 +59,16 @@ const translations = {
 };
 
 function applyLanguage() {
-  const userLang = (navigator.language || "en").toLowerCase();
-  const lang = userLang.startsWith("pt") ? "pt" : "en";
+  const params = new URLSearchParams(window.location.search);
+  let lang;
+  if (params.has("en") || params.get("lang") === "en") {
+    lang = "en";
+  } else if (params.has("pt") || params.get("lang") === "pt") {
+    lang = "pt";
+  } else {
+    const userLang = (navigator.language || "en").toLowerCase();
+    lang = userLang.startsWith("pt") ? "pt" : "en";
+  }
   const dict = translations[lang];
 
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
